@@ -86,5 +86,3 @@ streamlit run app.py
 
 - **Repositorio GitHub:** [Proyecto-Grupal-Toma-de-Decisiones-No-Supervisado-y-App-Streamlit](https://github.com/jpanquevavillamil-04/Proyecto-Grupal-Toma-de-Decisiones-No-Supervisado-y-App-Streamlit)
 - **App desplegada (Streamlit Cloud):** `PENDIENTE`
-- **Presentación / Video de sustentación:** `PENDIENTE`
-- **Segundo corte histórico (`RECENCIA_PREVIA`) e historial de promociones:** `PENDIENTE`
