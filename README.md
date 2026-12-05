@@ -85,4 +85,4 @@ streamlit run app.py
 ## Enlaces
 
 - **Repositorio GitHub:** [Proyecto-Grupal-Toma-de-Decisiones-No-Supervisado-y-App-Streamlit](https://github.com/jpanquevavillamil-04/Proyecto-Grupal-Toma-de-Decisiones-No-Supervisado-y-App-Streamlit)
-- **App desplegada (Streamlit Cloud):** `PENDIENTE`
+- **App desplegada (Streamlit Cloud):** `https://proyecto-grupal-toma-de-decisiones-no-supervisado-y-app-app-id.streamlit.app/´
